@@ -1,8 +1,8 @@
 By clicking on record (see edit mode), the recording process is started and a new point is immediately placed on the vehicles current location. If the setting ‘Auto-connect Start’ is enabled, this point will already be connected to the ‘Selected point’.  Now the player can drive the desired path/road to record as many points as he likes. When starting a new map it is recommended to simply start recording all the main roads to have an initial network to connect destinations to.
 
-When the record button is clicked again, it switches to a dual-way recording mode. This mode can be used to record ‘blue’ paths which can be driven in both directions.
+When the record button is clicked with the middle or right mouse button, it switches to a dual-way recording mode. This mode can be used to record ‘blue’ paths which can be driven in both directions.
 
-By clicking the record button a third time, the recording session is stopped. If the setting ‘Auto-connect end’ is enabled and a suitable point is found in the vicinity, the last recorded point will be connected to that point.
+By clicking the record button a again, the recording session is stopped. If the setting ‘Auto-connect end’ is enabled and a suitable point is found in the vicinity, the last recorded point will be connected to that point.
 If both auto-connect options are disabled you will have to connect the new recorded path to the existing network yourself.
 
 Important: If you manually create a connection that results in an angle over 90°, AutoDrive will not use this connection during the recalculation phase. 
