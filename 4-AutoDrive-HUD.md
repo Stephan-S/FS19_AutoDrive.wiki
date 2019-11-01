@@ -24,7 +24,7 @@ All buttons have a primary function which can be activated by left-clicking the 
         6.1 Increase counter
         6.2 Decrease counter
     7 Edit mode
-       7.1  This button toggles the edit mode. In this mode, all points of the network are drawn in the area of the current vehicle. The edit mode relevant buttons appear on the HUD. The red line is drawn from the vehicle’s center to the closest point. This point is always the one being used in all edit actions and is referred to as ‘Selected point’
+       7.1  This button toggles the edit mode. In this mode, all points of the network are drawn in the area of the current vehicle. The edit mode relevant buttons appear on the HUD. The red line is drawn from the vehicle’s center to the closest point. This point is always the one being used in all edit actions and is referred to as 'Closest Point'
 
 ## 4.1.2 Edit mode relevant buttons
     1 Recalculate
@@ -37,14 +37,14 @@ All buttons have a primary function which can be activated by left-clicking the 
     4 Next neighbour:
         4.1 Cycle forwards through the list of neighbours that is created when clicking ‘Show neighbour’.
         4.2 Cycle backwards
-    5 Create Destination
-        5.1 Create a connection at the currently ‘Selected point’
-        5.2 Rename the currently selected target destination
+    5 Create/Edit Destination
+        5.1 Create a destination at the currently 'Closest Point' (red line), if there are already a destination, it's edited
+        5.2 Rename the currently selected target  destination
     6 Toggle connection
-        6.1 Create a connection between the ‘Selected point’ (red line) and the ‘Neighor point’ (yellow line). If the connection already exists, it will be removed. The direction is always set towards the neighbour. So if you want to create a dual way road, you will have to repeat this process when having swapped these two points.
+        6.1 Create a connection between the 'Closest Point' (red line) and the ‘Neighor point’ (yellow line). If the connection already exists, it will be removed. The direction is always set towards the neighbour. So if you want to create a dual way road, you will have to repeat this process when having swapped these two points.
     7 Remove point
-        7.1 Remove the ‘Selected point’
-        7.2 Remove the destination at the ‘Selected point’
+        7.1 Remove the 'Closest Point' (red line)
+        7.2 Remove the destination at the 'Closest Point' (red line)
 
 # 4.2 HUD Destinations
 The HUD has two lines or elements to display the currently set destinations. Depending on the mode these targets have a slightly different meaning. There are icons in front of the destinations to convey this information.
