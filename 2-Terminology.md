@@ -1,9 +1,11 @@
-• point	-	A single point which is created by recording. Each point can be connected to multiple other points.
+Here are some words and there meaning:
 
-• destination	-	A destination is created at a point and it has a unique name. A destination cannot exist without a point but a point with a destination can have it’s destination removed without deleting the point.
+• waypoint / point: a single point which is created by recording or editing. Each point can be connected to multiple other points.
 
-• driver / vehicle	-	The vehicle currently controlled by AutoDrive in the given context
+• destination point: a destination point is created at a way point and it should have a unique name. A destination can not exist without a point but a point with a destination can have it’s destination removed without deleting the point.
 
-• Selected point	-	Point marked with the red line in edit mode (closest to vehicle)
+• driver / vehicle: the vehicle currently controlled by AutoDrive in the given context
 
-• Neighbour point	-	Point marked with yellow line in edit mode	
+• selected point: the waypoint marked with the red line in edit mode (closest to vehicle)
+
+• Neighbour point: a waypoint marked with at the end of a yellow line in edit mode
