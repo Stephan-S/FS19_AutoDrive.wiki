@@ -63,7 +63,7 @@ When the driver reaches it’s ‘Unload at’ level he will immediately start p
 # 3.6 Unload Bunker silo
 
 In the latest release this mode was removed. There will maybe a sub project for it.
-~~
+```
 This mode can only be used with vehicles that have a shovel attached. The basic idea is a one-click solution to empty drive-through bunker silos. 
 On startup, the vehicle will check for the required conditions. It needs a filled bunker silo in the vicinity (~100m?) and an attached shovel. If both conditions are met, the vehicle will initialize it’s front loader axis to aquire the correct values for up/down, load/unload and extend/retract motions.
 Then he will divide the bunker silo width into chunks as wide as his shovel + shovel addition (see settings) and start at the first line.
@@ -72,4 +72,5 @@ After the shovel is flled and the vehicle reversed from the bunker, it will scan
 
 _Caution: There is currently no collision detection included in this mode!_
 
-Since the vehicle tries to find the ideal loading position for the shovel automatically, it can happen that he lifts it’s front wheels up. There is a detection included for this scenario, which checks if all wheels are on the ground and starts lifting the shovel if this check returns false for a few hundred milliseconds.~~
+Since the vehicle tries to find the ideal loading position for the shovel automatically, it can happen that he lifts it’s front wheels up. There is a detection included for this scenario, which checks if all wheels are on the ground and starts lifting the shovel if this check returns false for a few hundred milliseconds.
+```
