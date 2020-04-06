@@ -46,23 +46,26 @@ This page should only give a short overview of all buttons.
    Like pressing CTRL+ALT+0 (zero) this button will open the AD settings.  
   
 **15.** record a route  
-   will follow...  
+   With LMB you can start the record of a one way route (green line), with RMB a two way route (blue line). The button will change the color if recording is active.  
+   If you click the button again (LMB), recording will stop.  
   
 **16.** route manager  
-   will follow...  
+   This button will open the route manager, where you can import/export your routes.
   
-**17.** create a target point  
-   will follow...  
+**17.** create a destination point  
+   This button will create a destination point at the way point, which is connected to the end of the red line.  
   
 **18.** delete a waypoint  
-   will follow...  
+   This button will delete the way point, which is connected to the end of the red line. If there is a destination at this waypoint, it will also be deleted.  
   
-**19.** modify a target point  
-   will follow...  
+**19.** modify a destination point  
+   This button will open a modify screen for the destination point selected in the HUD. There you can rename or delete it.
   
-**20.** delete a target point  
-   will follow...  
+**20.** delete a destination point  
+   This button will delete the destination point, which is connected to the end of the red line. The waypoint will stay there.  
   
 **21.** activate CoursePlay  
-   will follow...  
+   If active (yellow marked) AD will start CoursePlay after it has reached the destination point. This will only work for the AD modes "drive" and "pickup".  
   
+  
+_last update: 06.04.2020_  
