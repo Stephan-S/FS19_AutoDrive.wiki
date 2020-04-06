@@ -66,6 +66,7 @@ This page should only give a short overview of all buttons.
   
 **21.** activate CoursePlay  
    If active (yellow marked) AD will start CoursePlay after it has reached the destination point. This will only work for the AD modes "drive" and "pickup".  
+   
+   
+  _last update: 06.04.2020_  
   
-  
-_last update: 06.04.2020_  
