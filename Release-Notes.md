@@ -1,7 +1,6 @@
-# Release 1.1.0.4
+# Changelog for Release 1.1.0.4 (01.04.2020)
 https://github.com/Stephan-S/FS19_AutoDrive/releases
 This version can also be downloaded in the ingame modhub.
-## Changelog (01.04.2020)
 * FIX: Loading fertilizer/seeds at multisilos
 * FIX: Fixed handling park job for Courseplay controlled vehicles
 * TWEAK: AutoDrive now invokes a FieldExit Task dependent on the vehicle settings when driving for Courseplay
@@ -10,8 +9,7 @@ This version can also be downloaded in the ingame modhub.
 * ADDED: Possibility to switch between destination icons
 
 
-# 1.1.0.5-RC1
-## Changelog (07.04.2020)
+# Changelog 1.1.0.5-RC1 (07.04.2020)
 * FIX: Refueling at refuel triggers works again
 * FIX: Driver no longer unloads at any trigger along the path but respects Max Trigger range setting properly
 * FIX: MP syncing of trailer cover states
@@ -42,13 +40,11 @@ This version can also be downloaded in the ingame modhub.
 * ADDED: New GUI to view notification history
 * ADDED: New setting to select duration of notifications
 
-# 1.1.0.5-RC2
-## Changelog (08.04.2020)
+# Changelog 1.1.0.5-RC2 (08.04.2020)
 * FIX: new recorded routes in MP were invisible
 * FIX: button for route manager doesn't work
 
-# 1.1.0.5-RC3
-## Changelog (20.05.2020)
+# Changelog 1.1.0.5-RC3 (20.05.2020)
 * FIX: at the end of a drive-through silo will be stopped
 * TWEAK: improvements in pathfinding
 * TWEAK: improved field exit strategy
