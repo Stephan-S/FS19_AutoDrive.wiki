@@ -64,9 +64,9 @@ This page should only give a short overview of all buttons.
 **20.** delete a destination point  
    This button will delete the destination point, which is connected to the end of the red line. The waypoint will stay there.  
   
-**21.** activate CoursePlay  
-   If active (yellow marked) AD will start CoursePlay after it has reached the destination point. This will only work for the AD modes "drive" and "pickup".  
+**21.** activate CoursePlay and/or AIVE  
+   If active (yellow marked) AD will start CoursePlay or AIVE after it has reached the destination point. This will only work for the AD modes "drive" and "pickup".  
    
    
-  _last update: 06.04.2020_  
+  _last update: 30.05.2020_  
   
