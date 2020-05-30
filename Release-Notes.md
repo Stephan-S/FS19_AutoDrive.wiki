@@ -1,5 +1,5 @@
 # Changelog for Release 1.1.0.4 (01.04.2020)
-https://github.com/Stephan-S/FS19_AutoDrive/releases
+https://github.com/Stephan-S/FS19_AutoDrive/releases  
 This version can also be downloaded in the ingame modhub.
 * FIX: Loading fertilizer/seeds at multisilos
 * FIX: Fixed handling park job for Courseplay controlled vehicles
@@ -8,7 +8,7 @@ This version can also be downloaded in the ingame modhub.
 * ADDED: Setting to switch between holding down L-CTRL or using the second editor mode
 * ADDED: Possibility to switch between destination icons
 
-
+_Release Candicate can be download at the bottom of the github page._  
 # Changelog 1.1.0.5-RC1 (07.04.2020)
 * FIX: Refueling at refuel triggers works again
 * FIX: Driver no longer unloads at any trigger along the path but respects Max Trigger range setting properly
