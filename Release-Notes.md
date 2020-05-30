@@ -59,5 +59,8 @@ _The latest Release Candicate can be downloaded at the bottom of the github page
 * ADDED: marking of open routes and unconnected waypoints by a dead end sign (can be approached as destination)
 * REMOVED: all route nets completely removed from the mod (deprecated)
   
+
+***
+
   _last update: 30.05.2020_  
   
