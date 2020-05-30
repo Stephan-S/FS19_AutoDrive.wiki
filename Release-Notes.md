@@ -10,7 +10,7 @@ This version can also be downloaded in the ingame modhub.
 
 ***
   
-_Release Candicate can be download at the bottom of the github page._  
+_The latest Release Candicate can be downloaded at the bottom of the github page._  
 # Changelog 1.1.0.5-RC1 (07.04.2020)
 * FIX: Refueling at refuel triggers works again
 * FIX: Driver no longer unloads at any trigger along the path but respects Max Trigger range setting properly
