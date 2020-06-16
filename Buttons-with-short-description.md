@@ -28,7 +28,7 @@ This page should only give a short overview of all buttons.
    This button toggles the collision detection. It is onyl visible in the wide HUD and is solid white if active like shown here. Otherwise it will be greyed out.  
   
 **9.** several targets  
-   This button toggles the several target mode. It shows one target like shown here if a single target will be driven to. Otherwise it will show several targets.  
+   This button toggles the several target modes. It shows one target like shown here if a single target will be driven to. It can be changed to: one target, several targets for unloading, several targets for loading or a combination of both.  
   
 **10.** field exit  
    This button toggles the option for the field exit option (default, behind the start, nearest exit).  
@@ -68,5 +68,5 @@ This page should only give a short overview of all buttons.
    If active (yellow marked) AD will start CoursePlay or AIVE after it has reached the destination point. This will only work for the AD modes "drive" and "pickup".  
    
    
-  _last update: 30.05.2020_  
+  _last update: 16.06.2020_  
   
