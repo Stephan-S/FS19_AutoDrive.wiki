@@ -57,9 +57,36 @@ _The latest Release Candicate can be downloaded at the bottom of the github page
 * TWEAK: CP-Button can be switched to AIVE by right clicking
 * ADDED: new debug channel for the route network
 * ADDED: marking of open routes and unconnected waypoints by a dead end sign (can be approached as destination)
-* REMOVED: all route nets completely removed from the mod (deprecated)
+* REMOVED: all route networks were completely removed from the mod (deprecated)
   
-
+# Changelog 1.1.0.5-RC4 (16.06.2020)
+* FIX: collision detection does not work #1379
+* FIX: AD hands over to CP too early #1457
+* FIX: reverse driving with IT-Runner #1461
+* FIX: reverse driving with implements #1334
+* FIX: unloading at reverse trigger (multiple Targets) #1459
+* FIX: race condition with load from silo if empty
+* FIX: recording will be disabled if edit mode is left #1336
+* FIX: double chamber seeder refill issue #1328
+* FIX: seed drills and fertiliser spreaders no longer fill up by themselves #1299
+* FIX: seed drill will not be filled up to 100% #1421
+* FIX: AD doesn't refill fertilizer if seed tank is above the refill level #1465
+* FIX: save game error if the map name has a ' in the name #1473
+* FIX: sync multiple targets as default (1st target will no longer be delivered 2 times before regular operation)
+* TWEAK: Pickup and Deliver: changed settings and HUD button for mode selection
+* TWEAK: Pickup and Deliver: cycle destinations in a folder as pickup target
+* TWEAK: Pickup and Deliver: notification on finished job
+* TWEAK: Pickup and Deliver: try to unload at destinations as long as trailer has material loaded without drive to loading point in between
+* TWEAK: changed GUI scale setting to enlarge with right button
+* TWEAK: improved MP synchronisation for route recording
+* TWEAK: improved field exit for unloaders
+* TWEAK: revert back to RC2 route path finding
+* ADDED: AIVE tooltip in HUD (CP-/AIVE-button)
+* ADDED: setting "Collision heigth over ground" to adjust collision detection
+* ADDED: several targets can now be used to load and unload at targets #1347
+* REMOVED: obsolete settings (f.e. sync several targets, shovel width and height)
+  
+  
 ***
 
   _last update: 30.05.2020_  
