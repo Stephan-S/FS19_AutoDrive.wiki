@@ -87,7 +87,29 @@ _The latest Release Candicate can be downloaded at the bottom of the github page
 * REMOVED: obsolete settings (f.e. sync several targets, shovel width and height)
   
   
+# Changelog 1.1.0.5-RC5 (10.07.2020)
+* FIX: unloading when driving backwards to a trigger (multiple targets)
+* FIX: drive on if the pickup target is empty
+* FIX: after automatic refuelling at a petrol station, mode remains on "Drive" and does not switch back to previously set
+* FIX: several drivers/helpers on one tractor #1464
+* FIX: autocollision (railway barrier) does not work #1379
+* FIX: Horsch Maestro 12SW cannot be refilled with fertilizer #1503
+* FIX: AIVE button does not appear when CP is not used
+* TWEAK: improved reverse driving with implements and semi trailer
+* TWEAK: ignore front- and wheel loader attachments for driving backwards
+* TWEAK: parking with attachments has been improved
+* TWEAK: key binding for parking added (not preset) #1369
+* TWEAK: folder names are highlighted on mouseover
+* TWEAK: pulldown list is fully visible when scrolling down to the bottom
+* TWEAK: better detection of whether a vehicle is on a field
+* TWEAK: improved refill seeders with seed and fertilizer (multi silo)
+* TWEAK: cooperation with CP to stop AD vehicles until the silo compactor is in parking position (CP 6.02.00032 or higher needed)
+* ADDED: the height of the collision box above the road can be adjusted
+* ADDED: automatic turn lights can be set up in the AD settings
+* ADDED: a parking space can be assigned to attachments and trailers (only SP!)
+
+
 ***
 
-  _last update: 30.05.2020_  
+  _last update: 10.07.2020_  
   
