@@ -1,4 +1,4 @@
-With 1.1.0.5-RC6 there is only 1 edit mode left, to manage the waypoints and destinations.
+# With 1.1.0.5-RC6 there is only 1 edit mode left, to manage the waypoints and destinations.
 
 # General informations
 A left click on the edit button will activate the edit mode, a right click will only show the lines and target points.
@@ -18,8 +18,9 @@ connect two waypoints (blue line = two way) = if green line exists mark the 2nd 
 connect two waypoints (light blue line = backward) = press & keep LSHIFT, mark the 1st waypoint, then mark the 2nd
 de-/activate showing waypoint bubbles = press RCTRL (is activated as default at every start = showing waypoint bubbles)
 
-LCTRL = left CTRL key
-RCTRL = right CTRL key
-LALT = left ALT key
-LMB = left mouse button
-RMB = right mouse button
+LCTRL = left CTRL key 
+RCTRL = right CTRL key 
+LALT = left ALT key 
+LMB = left mouse button 
+RMB = right mouse button 
+ 
