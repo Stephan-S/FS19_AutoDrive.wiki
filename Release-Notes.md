@@ -107,9 +107,28 @@ _The latest Release Candicate can be downloaded at the bottom of the github page
 * ADDED: the height of the collision box above the road can be adjusted
 * ADDED: automatic turn lights can be set up in the AD settings
 * ADDED: a parking space can be assigned to attachments and trailers (only SP!)
+  
+  
+# Changelog 1.1.0.5-RC6 (23.09.2020):
+* TWEAK: the editor mode was revised and there is only one mode left (_for further details see [wiki](https://github.com/Stephan-S/FS19_AutoDrive/wiki/Edit-Mode)_)
+* TWEAK: the target pulldown list has a fixed title line with buttons:
+	- close all folders
+	- left click on the search button: search for a target, which opens then all folders, but shows only the results
+	- right click on the search button: clears the filter
+* TWEAK: the config will be saved everytime even there were no changes
+* TWEAK: improved handling of park destination with attachments
+* TWEAK: a notification will be shown if a vehicle is driving to refuel
+* TWEAK: added a safety distance of 2m for the front collision box to give room for vehicle in front to unload
+* TWEAK: trailer cover stays open until start driving to next target (f.e. waiting to overload at a target until filled)	
+* TWEAK MP: problems with loading and unloading trigger fixed
+* TWEAK MP: the game should save AD automatically, but we recommend the mod "dedi save"
+* TWEAK MP: debug settings will be synchronized
+* TWEAK MP: only admins can handle the route manager (save, load and delete)
+* REMOVED: obsolote settings in the experimental tab (f.e. reverse driving)
 
-
+  
+  
 ***
 
-  _last update: 10.07.2020_  
+  _last update: 23.09.2020_  
   
