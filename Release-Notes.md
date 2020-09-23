@@ -121,7 +121,7 @@ _The latest Release Candicate can be downloaded at the bottom of the github page
 * TWEAK: added a safety distance of 2m for the front collision box to give room for vehicle in front to unload
 * TWEAK: trailer cover stays open until start driving to next target (f.e. waiting to overload at a target until filled)	
 * TWEAK MP: problems with loading and unloading trigger fixed
-* TWEAK MP: the game should save AD automatically, but we recommend the mod "dedi save"
+* TWEAK MP: the game should save AD automatically, but we recommend the mod [dedi save](https://www.farming-simulator.com/mod.php?mod_id=126165)
 * TWEAK MP: debug settings will be synchronized
 * TWEAK MP: only admins can handle the route manager (save, load and delete)
 * REMOVED: obsolote settings in the experimental tab (f.e. reverse driving)
