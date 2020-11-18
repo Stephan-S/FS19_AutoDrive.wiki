@@ -16,7 +16,7 @@ This page should only give a short overview of all buttons.
    If a parking slot is defined, the button will display a solid white icon like shown here. If not, it will be greyed out.  
         
 **5.** Loops  
-   With LMB and RMB you can increase/decrease the amount of loops for the selected mode. Default is infinite like shown here and can be set from 1 to 8 loops.  
+   With LMB and RMB you can increase/decrease the amount of loops for the selected mode. Default is infinite like shown here and can be set from 1 to 9 loops.  
      
 **6.** max. speed (outside a field)  
    With LMB and RMB (or mouse wheel) you can increase/decrease the max. speed for this vehicle.  
