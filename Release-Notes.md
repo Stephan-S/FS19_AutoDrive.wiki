@@ -142,6 +142,7 @@ This version will be also available in the ingame modhub in the next days.
 	- when unloading, the machine does not run over the trigger, but stops, unloads and only then continues with the next task
 	- the motor is not switched off during unloading
 * TWEAK: refuel vehicle at closest refuel trigger, even if more than 1 destinations defined <15m around refuel trigger
+* TWEAK: electro vehicle are supported like normal ones
 * ADDED: Alpine DLC support
 * ADDED: Automatic Tip Side (Yes - AutoDrive select tip side automatically / No - the already selected tip side will be used)
 * ADDED: Automatic Trailer Covers (Yes - AutoDrive open and close trailer covers as needed / No - trailer covers will not be opened or closed by AutoDrive)
