@@ -133,6 +133,7 @@ https://github.com/Stephan-S/FS19_AutoDrive/releases
 This version will be also available in the ingame modhub in the next days.
 * FIX: RCTRL considered when not in edit mode #1614
 * FIX: show remaining drive time in MP
+* FIX: given AD names are synchronized in MP
 * TWEAK: further improvement of cooperation between AD and CP
 * TWEAK: loading routine complete new programmed:
 	- solved conflicts with GC triggers
