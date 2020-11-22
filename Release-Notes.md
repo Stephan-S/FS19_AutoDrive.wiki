@@ -126,9 +126,39 @@ _The latest Release Candicate can be downloaded at the bottom of the github page
 * TWEAK MP: only admins can handle the route manager (save, load and delete)
 * REMOVED: obsolote settings in the experimental tab (f.e. reverse driving)
 
-  
-  
 ***
 
-  _last update: 23.09.2020_  
+# Changelog for Release 1.1.0.6 (22.11.2020)
+https://github.com/Stephan-S/FS19_AutoDrive/releases  
+This version will be also available in the ingame modhub in the next days.
+* FIX: RCTRL considered when not in edit mode #1614
+* FIX: show remaining drive time in MP
+* TWEAK: further improvement of cooperation between AD and CP
+* TWEAK: loading routine complete new programmed:
+	- solved conflicts with GC triggers
+	- every 3sec if waiting for load at empty trigger, short animation is shown (if provided by loading station)
+	- switch off motor after 10sec waiting
+* TWEAK: Unloader routine improved:
+	- when unloading, the machine does not run over the trigger, but stops, unloads and only then continues with the next task
+	- the motor is not switched off during unloading
+* TWEAK: refuel vehicle at closest refuel trigger, even if more than 1 destinations defined <15m around refuel trigger
+* ADDED: Alpine DLC support
+* ADDED: Automatic Tip Side (Yes - AutoDrive select tip side automatically / No - the already selected tip side will be used)
+* ADDED: Automatic Trailer Covers (Yes - AutoDrive open and close trailer covers as needed / No - trailer covers will not be opened or closed by AutoDrive)
+* ADDED: Beacon lights (Yes - Use beacon lights automatic outside of fields / No - beacon lights will not be turned on or off automatically)
+* ADDED: Mark previous and next points of selected one with another color -> mouse-over waypoint, pink=previous waypoint, yellow=next waypoint
+* ADDED: open and close folders by click on folder name
+* ADDED: toggle show waypoint markers in edit mode (RCTRL)
+* ADDED: added key binding for "Continue" (not predefined) #1631 
+* ADDED: Parking when job is completed, only available in modi pickup and deliver and deliver only: when the job is completed, the stored parking position of the vehicle/attachment is approached. On dedi server only available for vehicle parking!
+	- the selected vehicle/attachment defines the park destination at start of AD
+	- if no parking destination is defined for the selected vehicle/attachment, a notification will be displayed, the job continues and the end position is then the first destination in the HUD
+	- after starting AD, an added or changed parking destination for the selected vehicle/attachment is not considered for parking at the end of work
+* ADDED: map name removed for the config file, now will be always: AutoDrive_config.xml
+	- the previous map config will be read and on 1st save then converted automatically
+	- in the new format the map name will no longer be evaluated, but as info at the beginning of config file written in the tag MapName  
+ 
+***
+
+  _last update: 22.11.2020_  
   
