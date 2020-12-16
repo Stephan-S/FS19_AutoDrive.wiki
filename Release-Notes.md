@@ -129,8 +129,6 @@ _The latest Release Candicate can be downloaded at the bottom of the github page
 ***
 
 # Changelog for Release 1.1.0.6 (22.11.2020)
-https://github.com/Stephan-S/FS19_AutoDrive/releases  
-This version will be also available in the ingame modhub in the next days.
 * FIX: RCTRL considered when not in edit mode #1614
 * FIX: show remaining drive time in MP
 * FIX: given AD names are synchronized in MP
@@ -162,5 +160,18 @@ This version will be also available in the ingame modhub in the next days.
  
 ***
 
-  _last update: 22.11.2020_  
+# Changelog for Release 1.1.0.7 (16.12.2020)
+* FIX: added missing AIVE #1605
+* FIX: loops were not counted in MP
+* FIX: ignore invalid in-out waypoints when reading config
+* TWEAK: reset park at end job if no park position set
+* TWEAK: show go to destination in HUD if no park pos found
+* TWEAK: keep engine on if unloading is still in progress
+* ADDED: support for trailed combines
+* ADDED: load water from water plane of map
+* REMOVE: ingame help as it was obsolete
+
+***
+
+  _last update: 16.12.2020_  
   
