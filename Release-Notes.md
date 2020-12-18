@@ -161,6 +161,7 @@ _The latest Release Candicate can be downloaded at the bottom of the github page
 ***
 
 # Changelog for Release 1.1.0.7 (16.12.2020)
+You need the latest version of FS19.
 * FIX: added missing AIVE #1605
 * FIX: loops were not counted in MP
 * FIX: ignore invalid in-out waypoints when reading config
