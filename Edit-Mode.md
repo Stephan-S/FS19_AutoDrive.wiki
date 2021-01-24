@@ -24,9 +24,12 @@
 ***
 
 
-* LCTRL = left CTRL key 
-* RCTRL = right CTRL key 
-* LALT = left ALT key 
-* LMB = left mouse button 
-* RMB = right mouse button 
+* LCTRL = Left CTRL key 
+* RCTRL = Right CTRL key 
+* LALT = Left ALT key 
+* RALT = Right ALT key or ALT GR 
+* LMB = Left mouse button 
+* RMB = Right mouse button 
+* LSHIFT = Left SHIFT 
+* RSHIFT = Right SHIFT 
  
