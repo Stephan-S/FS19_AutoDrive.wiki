@@ -14,8 +14,9 @@ This version can also be downloaded in the ingame modhub.
 ***
 
 # Changelog for Release 1.1.0.8 (28.02.2021)
-https://github.com/Stephan-S/FS19_AutoDrive/releases/latest
-This version can NOT be downloaded in the ingame modhub, only 1.1.0.7
+https://github.com/Stephan-S/FS19_AutoDrive/releases/latest 
+This version can NOT be downloaded in the ingame modhub, only 1.1.0.7! 
+
 ### FIX: Middle click snaps waypoint to vehicle in edit mode #1723
 ### TWEAK: Changed calculation of reverse distance and speed after harvester unloading
 ### TWEAK: improved waypoint movement, do not glitch into / below visible ground
