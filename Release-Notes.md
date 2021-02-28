@@ -47,8 +47,8 @@ This version can NOT be downloaded in the ingame modhub, only 1.1.0.7!
 ### ADDED: new key+mouse combination to set/delete P destination
 left-mouse -> no change, will send vehicle to park in every AD Mode
 ### ADDED: remove assigned parking space:
-* Editormode (red bubbles) + RCTRL + right-mouse on P -> set/override P with 1st destination in HUD
-* Editormode (red bubbles) + RALT + right-mouse on P -> delete assigned parking space
+* Editormode (red bubbles) + LCTRL + right-mouse on P -> set/override P with 1st destination in HUD
+* Editormode (red bubbles) + LALT + right-mouse on P -> delete assigned parking space
  
 ***
 
