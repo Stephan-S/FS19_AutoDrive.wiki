@@ -17,7 +17,7 @@ This version can also be downloaded in the ingame modhub.
 https://github.com/Stephan-S/FS19_AutoDrive/releases/latest
 This version can NOT be downloaded in the ingame modhub, only 1.1.0.7
 * Test
- * Test2
+** Test2
 
 ***
 
