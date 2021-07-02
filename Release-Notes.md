@@ -1,3 +1,45 @@
+# Changelog for Release 1.1.1.4 (02.07.2021)
+https://github.com/Stephan-S/FS19_AutoDrive/releases/latest  
+This version can NOT be downloaded in the ingame modhub! 
+
+### FIXED:
+* error "can't change money of spectator farm" #1972
+* no motor active in BGA unloader mode and some use cases with harvester
+* problems with teleport solved (update of Tardis mod needed) #1992
+
+### TWEAKS:
+* added editor tips for the HUD
+* bunkersilo unload: unloader stopps if blocked by something and continues if free
+* BGA mode: several tweaks
+* user initiated refuel: vehicle is looking for diesel or electric, but not for DEF
+* shortcut issue in route finder solved
+
+
+### NEW: "Network section modification"
+	select the road junction waypoint
+	press and hold key to change: LCTRL -> change direction / LSHIFT -> change prio
+	hover with the mouse pointer over the first waypoint of the section to be changed -> preview the change
+	LMB -> execute the change on the section
+	IMPORTANT: the key combination LSHIFT + LCTRL + LALT deletes the section (no Undo!!!)
+	the change is valid until the next crossing or the beginning of the backward drive
+	the change is valid for the whole section and another direction or priority in the section is set to the new one
+
+### NEW: "Color assignment for users with different color perception"
+	Important: assignment can only be changed in an SP game, but the assigned colors are adopted then for all SP and MP games.
+	the color assignments are stored in the subfolder "Autodrive" in the FS folder, not in the savegame (file "AutoDrive_LocalSettings.xml")
+	to activate set "ColorAssignmentMode"= YES in the Experimental Features, then display the color pattern in editor mode via LCTRL + LMB
+	after clicking on a waypoint in the color triangle a list with the AD elements appears, where you can assign this color then
+	"Save": the assignment is saved for the selected AD item (will be saved immediately, no game save required)
+	"Reset": restores the original AD color for the selected item (regardless of the selected color waypoint)
+	to hide the color pattern: exit AD editor mode
+	for general deactivation in Experimental Features set "ColorAssignmentMode"= to NO
+	Note: during the active "ColorAssignmentMode" no creation of waypoints via LCTRL is possible!
+
+
+***
+
+
+
 # Changelog for Release 1.1.1.2 (12.06.2021)
 https://github.com/Stephan-S/FS19_AutoDrive/releases/latest  
 This version can NOT be downloaded in the ingame modhub! 
