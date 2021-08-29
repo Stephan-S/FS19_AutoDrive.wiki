@@ -1,3 +1,30 @@
+# Changelog for Release 1.1.1.6 (29.08.2021)
+https://github.com/Stephan-S/FS19_AutoDrive/releases/latest  
+This version can NOT be downloaded in the ingame modhub! 
+
+### FIXED:
+* the helper was paid under certain circumstances after all, although it was set to 0% #2023
+* the parking location changed for the tractor to parking location from the seeder #2034
+* possible fix for closing the selection menu when another player tabs between vehicles (dedi server) #1709
+* AD Java editor was updated to handle the new secondary routes (since AD 1.1.1.2) #2050
+
+### NEW: "handle vehicles with EasyAutoload"
+	AD can control vehicles/trailers which are using the Easy Autoload script in a version >0.1.1.0
+	the set loading % is taken into account (as e.g. when loading at the silo)
+	loading is done in AD-typical way in silo distance to the loading target point
+	the unloading side must be set vehicle-specifically (default: "Unload Off")
+	the type of cargo can be set in the AD HUD directly
+	the load type set in the F1 menu cannot be imported as the script does not have an interface for it
+	workaround: change vehicle or get in/out of it
+	the selectable load type in the AD HUD depends on the vehicle mod (check this in the F1 menu if the text is too long)
+	if an other load type is set when reaching the loading zone and the correct load type is selected during this time, loading is often not done -> EAL limitation
+	Important: mixed operation with other material loads is not supported!
+
+
+***
+
+
+
 # Changelog for Release 1.1.1.4 (02.07.2021)
 https://github.com/Stephan-S/FS19_AutoDrive/releases/latest  
 This version can NOT be downloaded in the ingame modhub! 
