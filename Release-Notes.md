@@ -21,7 +21,7 @@ This version will be uploaded to the ingame modhub!
 * non-functional settings have been moved to a new separate page (turn signal setting and rotating beacon)
 
 ### MEGATWEAK: Chopper and Harvester unloader routine complete rework
-**IMPORTANT:** still not working properly with in-game sugarcane harvester**!**
+**IMPORTANT:** still not working properly with in-game sugarcane harvester!
 
 * Turn maneuver calculation optimized/faster
 * Harvester controlled by helper: the unloader reverses when the harvester turns to make room for turning
