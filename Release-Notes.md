@@ -1,6 +1,7 @@
 # Changelog for Release 1.1.1.8 (09.10.2021)
 https://github.com/Stephan-S/FS19_AutoDrive/releases/latest  
-This version will be uploaded to the ingame modhub! 
+Since Giants has tightened the requirements for a release in the modhub, 1.1.1.8 was rejected. 
+Therefore this and all future versions will only be available here on github. 
 
 ### FIXED:
 * Game freezes (Error: PathFinderModule.lua:1958: bad argument #2 to 'max') #2027 & #2033
